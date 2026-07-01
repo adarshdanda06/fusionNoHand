@@ -1,0 +1,14 @@
+# CV/ML bridge dependencies (external Python, NOT Fusion's interpreter).
+# Install into a dedicated venv -- see docs/SETUP.md.
+#
+# Pinned to versions known to provide prebuilt wheels for CPython 3.10/3.11,
+# which is what MediaPipe currently supports. If you are on 3.12+, create the
+# venv with a 3.11 interpreter (pyenv / python3.11 -m venv).
+
+mediapipe==0.10.14      # Hands landmark model (bundles a compatible protobuf)
+opencv-python==4.10.0.84
+numpy>=1.24,<2.0        # MediaPipe 0.10.x is not yet NumPy 2.x compatible
+
+# --- Optional: only needed for the trained CNN+LSTM classifier -------------
+# Uncomment to enable GB_CLASSIFIER=lstm. Rule-based path needs none of this.
+# tensorflow==2.16.1     # or tensorflow-macos / tensorflow-cpu

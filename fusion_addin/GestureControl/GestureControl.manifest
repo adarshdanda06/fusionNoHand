@@ -1,0 +1,14 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "addin",
+    "author": "fusionNoHand",
+    "description": {
+        "": "Control the Fusion 360 viewport and assembly explode/reassemble with webcam hand gestures. Listens on a local socket for gesture events from an external MediaPipe-based CV bridge."
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true,
+    "iconFilename": "resources/icon",
+    "version": "0.1.0",
+    "runOnStartup": false,
+    "id": "gesture-control-fusionnohand-0001"
+}
